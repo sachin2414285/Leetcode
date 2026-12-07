@@ -140,6 +140,7 @@
 | [0134-gas-station](https://github.com/sachin2414285/Leetcode/tree/master/0134-gas-station) |
 | [0324-wiggle-sort-ii](https://github.com/sachin2414285/Leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0397-integer-replacement](https://github.com/sachin2414285/Leetcode/tree/master/0397-integer-replacement) |
+| [0402-remove-k-digits](https://github.com/sachin2414285/Leetcode/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sachin2414285/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sachin2414285/Leetcode/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/sachin2414285/Leetcode/tree/master/1968-array-with-elements-not-equal-to-average-of-neighbors) |
@@ -223,6 +224,7 @@
 | [0071-simplify-path](https://github.com/sachin2414285/Leetcode/tree/master/0071-simplify-path) |
 | [0389-find-the-difference](https://github.com/sachin2414285/Leetcode/tree/master/0389-find-the-difference) |
 | [0394-decode-string](https://github.com/sachin2414285/Leetcode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/sachin2414285/Leetcode/tree/master/0402-remove-k-digits) |
 | [0917-reverse-only-letters](https://github.com/sachin2414285/Leetcode/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sachin2414285/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/sachin2414285/Leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -263,6 +265,7 @@
 | [0032-longest-valid-parentheses](https://github.com/sachin2414285/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/sachin2414285/Leetcode/tree/master/0071-simplify-path) |
 | [0394-decode-string](https://github.com/sachin2414285/Leetcode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/sachin2414285/Leetcode/tree/master/0402-remove-k-digits) |
 | [0901-online-stock-span](https://github.com/sachin2414285/Leetcode/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sachin2414285/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0946-validate-stack-sequences](https://github.com/sachin2414285/Leetcode/tree/master/0946-validate-stack-sequences) |
@@ -313,6 +316,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/sachin2414285/Leetcode/tree/master/0402-remove-k-digits) |
 | [0901-online-stock-span](https://github.com/sachin2414285/Leetcode/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/sachin2414285/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2865-beautiful-towers-i](https://github.com/sachin2414285/Leetcode/tree/master/2865-beautiful-towers-i) |
