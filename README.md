@@ -10,6 +10,7 @@
 | [0055-jump-game](https://github.com/sachin2414285/Leetcode/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/sachin2414285/Leetcode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sachin2414285/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sachin2414285/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sachin2414285/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/sachin2414285/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/sachin2414285/Leetcode/tree/master/0134-gas-station) |
@@ -133,6 +134,7 @@
 | [0032-longest-valid-parentheses](https://github.com/sachin2414285/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/sachin2414285/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/sachin2414285/Leetcode/tree/master/0055-jump-game) |
+| [0085-maximal-rectangle](https://github.com/sachin2414285/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sachin2414285/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/sachin2414285/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0397-integer-replacement](https://github.com/sachin2414285/Leetcode/tree/master/0397-integer-replacement) |
@@ -270,6 +272,7 @@
 | [0032-longest-valid-parentheses](https://github.com/sachin2414285/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/sachin2414285/Leetcode/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sachin2414285/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sachin2414285/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0394-decode-string](https://github.com/sachin2414285/Leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/sachin2414285/Leetcode/tree/master/0402-remove-k-digits) |
 | [0735-asteroid-collision](https://github.com/sachin2414285/Leetcode/tree/master/0735-asteroid-collision) |
@@ -319,12 +322,14 @@
 ## Matrix
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/sachin2414285/Leetcode/tree/master/0085-maximal-rectangle) |
 | [1572-matrix-diagonal-sum](https://github.com/sachin2414285/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/sachin2414285/Leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sachin2414285/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/sachin2414285/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/sachin2414285/Leetcode/tree/master/0402-remove-k-digits) |
 | [0901-online-stock-span](https://github.com/sachin2414285/Leetcode/tree/master/0901-online-stock-span) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/sachin2414285/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
