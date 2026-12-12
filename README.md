@@ -9,6 +9,7 @@
 | [0053-maximum-subarray](https://github.com/sachin2414285/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/sachin2414285/Leetcode/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/sachin2414285/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/sachin2414285/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sachin2414285/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sachin2414285/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sachin2414285/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -160,6 +161,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sachin2414285/Leetcode/tree/master/0078-subsets) |
 | [0371-sum-of-two-integers](https://github.com/sachin2414285/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/sachin2414285/Leetcode/tree/master/0389-find-the-difference) |
 | [0397-integer-replacement](https://github.com/sachin2414285/Leetcode/tree/master/0397-integer-replacement) |
@@ -386,4 +388,8 @@
 |  |
 | ------- |
 | [0181-employees-earning-more-than-their-managers](https://github.com/sachin2414285/Leetcode/tree/master/0181-employees-earning-more-than-their-managers) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/sachin2414285/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
