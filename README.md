@@ -77,6 +77,7 @@
 | [2351-first-letter-to-appear-twice](https://github.com/sachin2414285/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [2465-number-of-distinct-averages](https://github.com/sachin2414285/Leetcode/tree/master/2465-number-of-distinct-averages) |
 | [2549-count-distinct-numbers-on-board](https://github.com/sachin2414285/Leetcode/tree/master/2549-count-distinct-numbers-on-board) |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/sachin2414285/Leetcode/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sachin2414285/Leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/sachin2414285/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Math
@@ -197,6 +198,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sachin2414285/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sachin2414285/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/sachin2414285/Leetcode/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/sachin2414285/Leetcode/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 ## Binary Tree
 |  |
 | ------- |
@@ -223,6 +225,7 @@
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sachin2414285/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/sachin2414285/Leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sachin2414285/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/sachin2414285/Leetcode/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sachin2414285/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Rolling Hash
 |  |
@@ -254,6 +257,7 @@
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sachin2414285/Leetcode/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sachin2414285/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2351-first-letter-to-appear-twice](https://github.com/sachin2414285/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/sachin2414285/Leetcode/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [3110-score-of-a-string](https://github.com/sachin2414285/Leetcode/tree/master/3110-score-of-a-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/sachin2414285/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Counting
@@ -261,6 +265,7 @@
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/sachin2414285/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/sachin2414285/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
+| [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/sachin2414285/Leetcode/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/sachin2414285/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Breadth-First Search
 |  |
