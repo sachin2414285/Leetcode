@@ -270,6 +270,7 @@
 | [2351-first-letter-to-appear-twice](https://github.com/sachin2414285/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/sachin2414285/Leetcode/tree/master/2981-find-longest-special-substring-that-occurs-thrice-i) |
 | [3110-score-of-a-string](https://github.com/sachin2414285/Leetcode/tree/master/3110-score-of-a-string) |
+| [3163-string-compression-iii](https://github.com/sachin2414285/Leetcode/tree/master/3163-string-compression-iii) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/sachin2414285/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Counting
 |  |
