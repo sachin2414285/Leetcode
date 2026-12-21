@@ -8,6 +8,7 @@
 | [0015-3sum](https://github.com/sachin2414285/Leetcode/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/sachin2414285/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/sachin2414285/Leetcode/tree/master/0055-jump-game) |
+| [0073-set-matrix-zeroes](https://github.com/sachin2414285/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/sachin2414285/Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/sachin2414285/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sachin2414285/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -66,6 +67,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/sachin2414285/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/sachin2414285/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/sachin2414285/Leetcode/tree/master/0013-roman-to-integer) |
+| [0073-set-matrix-zeroes](https://github.com/sachin2414285/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/sachin2414285/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0389-find-the-difference](https://github.com/sachin2414285/Leetcode/tree/master/0389-find-the-difference) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sachin2414285/Leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -360,6 +362,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/sachin2414285/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/sachin2414285/Leetcode/tree/master/0085-maximal-rectangle) |
 | [1572-matrix-diagonal-sum](https://github.com/sachin2414285/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/sachin2414285/Leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
