@@ -106,6 +106,7 @@
 | [2843-count-symmetric-integers](https://github.com/sachin2414285/Leetcode/tree/master/2843-count-symmetric-integers) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/sachin2414285/Leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sachin2414285/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/sachin2414285/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -149,6 +150,7 @@
 | [2549-count-distinct-numbers-on-board](https://github.com/sachin2414285/Leetcode/tree/master/2549-count-distinct-numbers-on-board) |
 | [2582-pass-the-pillow](https://github.com/sachin2414285/Leetcode/tree/master/2582-pass-the-pillow) |
 | [3842-toggle-light-bulbs](https://github.com/sachin2414285/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sachin2414285/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -279,6 +281,7 @@
 | [3110-score-of-a-string](https://github.com/sachin2414285/Leetcode/tree/master/3110-score-of-a-string) |
 | [3163-string-compression-iii](https://github.com/sachin2414285/Leetcode/tree/master/3163-string-compression-iii) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/sachin2414285/Leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3894-traffic-signal-color](https://github.com/sachin2414285/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
